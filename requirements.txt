@@ -1,0 +1,8 @@
+ursina[extras]
+diffusers
+transformers
+accelerate
+scipy
+huggingface-hub
+numpy
+Pillow
